@@ -7,7 +7,7 @@ image: "assets/images/materials-hw-thumbnail.png"
 
 <div class="pdf-container">
     <iframe
-        src="{{ '/assets/Materials_final_HW.pdf' | relative_url }}"
+        src="{{ '/assets/Materials_Torque_Wrench_Design.pdf' | relative_url }}"
         width="100%"
         height="900px"
         style="border: none;"
